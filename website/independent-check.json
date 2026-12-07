@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "source_rows_checked": 5,
+  "planning_records_checked": 525,
+  "method": "Independent brute-force section-count search and repeated-session accounting",
+  "planted_corruptions": [
+    {
+      "corruption": "wrong_minutes",
+      "rejected": true
+    },
+    {
+      "corruption": "missing_plan",
+      "rejected": true
+    },
+    {
+      "corruption": "wrong_feasibility",
+      "rejected": true
+    }
+  ],
+  "result_sha256": "0bbe24a1431c38681b374e5029fb689d91a5a9b6fc86d332b771e97ac5433c5e",
+  "checker_sha256": "df863fad186305b9b23b350440d2e736832c3f8a99fc36c26ebb7650d5394340"
+}
