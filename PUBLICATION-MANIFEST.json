@@ -1,0 +1,29 @@
+{
+  "scope": "Reviewed public derivative; excludes private acquisitions, correspondence, resume and execution history",
+  "files": {
+    "build.py": "dc183e26ba42fdfed4af0ddbc28ce181e04f619b97c0b787b2af30c3f00adf15",
+    "run.py": "4228ff041c0312d35a6a73d5114fb755aa32d0926f4ab405391ad0cf94784594",
+    "REPRODUCTION-NOTE.md": "772729baf9e962d122493754b03a3149059d82ba06e26599793fce59bfd7c318",
+    "check.py": "df863fad186305b9b23b350440d2e736832c3f8a99fc36c26ebb7650d5394340",
+    "QUALITY.md": "fa9b6aa1978ab6d2e4c2b11109f2c252bbdcd0cc140c6aba2823cfcbd3d9225e",
+    "README.md": "b568a0f111677f22145740f514b03ebf5a119b1a0696fccc2168761bb85ce1ae",
+    ".gitignore": "00012a75dc623c4bfdc78632065783620a0081905c71716d96ba0e4d59adf1e2",
+    "inputs.json": "8ea9e3390a69989d750ca2916a93c2a4b12fd09f41eccf9d4b905dc1bfe752b7",
+    "FINDINGS.md": "3cfe7cfaf517bf7a1843da589f58b83a81d8c8c545675570e7034e63a72ab20c",
+    "READING.md": "c1e9319e373ff7b1485074f13b61dfc257b2eb9e57ab14ee8319e71139435b3a",
+    "PROTOCOL.md": "460ef1721c8c4d04c0187a2e05a72ff807b379de179939c3271cfc10f8c5479c",
+    "website/study.json": "0bbe24a1431c38681b374e5029fb689d91a5a9b6fc86d332b771e97ac5433c5e",
+    "website/index.html": "54d7bfc1602d2328339736a2b153865e3f3028a55c7a9ee0d211c3190c5848c7",
+    "website/app.f0084700ed8c69f7.js": "f0084700ed8c69f70174a4fdd9a53e8007ceb03efa5b61f1cf975ea64f39f25e",
+    "website/independent-check.json": "eaabc017e4d557cbd33642e1c11b1486052e874e89a1e54506118de865439ea6",
+    "website/protocol.txt": "460ef1721c8c4d04c0187a2e05a72ff807b379de179939c3271cfc10f8c5479c",
+    "website/404.html": "af8fc3f784f71f0ab1dd6a242aad028ee07741175a80507f67e5372558c397ff",
+    "website/.nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "website/findings.txt": "3cfe7cfaf517bf7a1843da589f58b83a81d8c8c545675570e7034e63a72ab20c",
+    "website/app.js": "f0084700ed8c69f70174a4fdd9a53e8007ceb03efa5b61f1cf975ea64f39f25e",
+    "results/study.json": "0bbe24a1431c38681b374e5029fb689d91a5a9b6fc86d332b771e97ac5433c5e",
+    "results/independent-check.json": "eaabc017e4d557cbd33642e1c11b1486052e874e89a1e54506118de865439ea6",
+    ".github/workflows/pages.yml": "84abc26671bf65923eb0ba52ed5449c129b4a284169d9e0419eaca59281989c6"
+  },
+  "note": "Full-file SHA-256; manifest excludes itself and Git metadata."
+}
