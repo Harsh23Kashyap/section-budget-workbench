@@ -1,0 +1,21 @@
+{
+  "source": "https://doi.org/10.1187/cbe.15-02-0040",
+  "location": "Table 1, main paper page 2",
+  "cohorts": [
+    {"year":"2007–2008","enrolled":79,"sections":1,"meetings_per_week":3,"minutes_per_student_week":150,"mode":"standard"},
+    {"year":"2008–2009","enrolled":88,"sections":1,"meetings_per_week":3,"minutes_per_student_week":150,"mode":"standard"},
+    {"year":"2009–2010","enrolled":78,"sections":1,"meetings_per_week":3,"minutes_per_student_week":150,"mode":"standard"},
+    {"year":"2011–2012","enrolled":111,"sections":3,"meetings_per_week":1,"minutes_per_student_week":75,"mode":"flipped"},
+    {"year":"2012–2013","enrolled":133,"sections":2,"meetings_per_week":2,"minutes_per_student_week":100,"mode":"flipped"}
+  ],
+  "planning_enrollments": [79,88,78,111,133],
+  "planning_capacities": [30,40,50,60,70,80,90],
+  "planning_weekly_minutes": [75,100,150],
+  "planning_instructor_budgets": [150,200,225,300,450],
+  "assumptions": [
+    "Sections meet separately with the same instructor; model contact minutes are sections times weekly minutes per student.",
+    "Section capacities are planning constraints, not observed maxima inferred from average section sizes.",
+    "No preparation, grading, recording, TA or room-transition time is included.",
+    "No learning-outcome benefit is estimated by the planning model."
+  ]
+}
